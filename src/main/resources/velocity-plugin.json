@@ -1,0 +1,8 @@
+{
+  "id": "portfoliolobby",
+  "name": "Portfolio Lobby",
+  "version": "1.0.0",
+  "description": "Starter Velocity proxy plugin: /lobby and /proxyinfo",
+  "authors": ["Portfolio"],
+  "main": "dev.portfolio.proxy.ProxyPlugin"
+}
